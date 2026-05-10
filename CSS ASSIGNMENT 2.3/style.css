@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #21342e;
+}
+
+.page {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    background: #ffffff;
+}
+
+.left-side {
+    width: 50%;
+    height: 100%;
+    position: relative;
+    background: #ffffff;
+    padding: 38px 0 0 44px;
+}
+
+.right-side {
+    width: 50%;
+    height: 100%;
+    position: relative;
+    background: #8f3d28;
+    background-image: radial-gradient(circle at 38% 48%, #b65d35 0%, #8f3d28 42%, #77301f 100%);
+    color: #f9ead6;
+}
+
+.left-header {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.left-header h2 {
+    font-size: 26px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.search-box {
+    width: 280px;
+    height: 44px;
+    background: #f1f1f1;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 18px;
+    color: #777777;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+}
+
+.classification-title {
+    position: absolute;
+    left: 68px;
+    top: 470px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 55px;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #122e27;
+    transform: rotate(-90deg);
+    transform-origin: left top;
+}
+
+.details-list {
+    position: absolute;
+    left: 300px;
+    top: 200px;
+    width: 310px;
+}
+
+.detail-row {
+    min-height: 74px;
+    border-bottom: 1px solid #e3e3e3;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding-top: 4px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #b9352a;
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+.detail-row p {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.detail-row b {
+    font-size: 14px;
+}
+
+.navbar {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 62px;
+}
+
+.navbar a {
+    color: #fff1df;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.product-info {
+    position: absolute;
+    top: 172px;
+    left: 250px;
+    width: 320px;
+}
+
+.product-info h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 46px;
+    line-height: 48px;
+    font-weight: 500;
+    color: #fff2df;
+    margin-bottom: 46px;
+}
+
+.info-grid {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin-bottom: 46px;
+}
+
+.shoe-icon {
+    width: 68px;
+    height: 88px;
+    border: 2px solid #f7dfc5;
+    color: #f7dfc5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 24px;
+    border-radius: 34px 34px 14px 14px;
+}
+
+.divider {
+    width: 1px;
+    height: 112px;
+    background: #e6c5a6;
+}
+
+.mini-info p {
+    position: relative;
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 17px;
+    padding-left: 34px;
+}
+
+.big-icon {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 25px;
+    color: #f6d9bc;
+}
+
+.product-info h3 {
+    font-size: 31px;
+    color: #ffe1bd;
+    margin-bottom: 20px;
+}
+
+.product-info label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #fff3e6;
+}
+
+.product-info input {
+    width: 17px;
+    height: 17px;
+    margin-right: 12px;
+    accent-color: #ffffff;
+}
+
+.product-info button {
+    width: 210px;
+    height: 48px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #ead2ad;
+    color: #2e2119;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.image-box {
+    position: absolute;
+    left: 50%;
+    top: 53%;
+    width: 520px;
+    height: 810px;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 35px 30px rgba(41, 23, 14, 0.28));
+}
+
+.image-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
